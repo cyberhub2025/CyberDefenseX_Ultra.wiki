@@ -71,7 +71,7 @@ The proposed system avoids this repeated wide comparison by converting the Excel
 
 ## System Overview
 
-<img width="2752" height="1536" alt="Blockchain_research" src="https://github.com/user-attachments/assets/82812b96-de37-43bd-8040-27891eb0036c" />  
+<img width="2752" height="700" alt="Blockchain_research" src="https://github.com/user-attachments/assets/82812b96-de37-43bd-8040-27891eb0036c" />  
 
 ## Rows to SHA-256, Leader, Workers, Backup, and Recovery WorkFlow
 
