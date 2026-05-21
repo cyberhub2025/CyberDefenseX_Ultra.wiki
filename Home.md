@@ -297,7 +297,7 @@ flowchart TD
         <b>Shuvojit Samanta</b>
       </a>
       <br />
-      Project Architect & AI/ML Engineer
+      Architect & Blockchain Developer
     </td>
     <td align="center" width="300px">
       <a href="https://github.com/gitadak">
@@ -306,7 +306,7 @@ flowchart TD
         <b>Soumyadeep Adak</b>
       </a>
       <br />
-      Blockchain & Smart Contracts Developer
+      Cybersecurity Specialist 
     </td>
     <td align="center" width="300px">
       <a href="https://github.com/Piyush-Sarkar">
@@ -324,7 +324,7 @@ flowchart TD
         <b>Imon Purkait</b>
       </a>
       <br />
-      Ethical Hacker & Cybersecurity Specialist
+      Ethical Hacker & Technical Writer
     </td>
   </tr>
 </table>
