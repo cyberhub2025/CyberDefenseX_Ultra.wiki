@@ -297,7 +297,7 @@ flowchart TD
         <b>Shuvojit Samanta</b>
       </a>
       <br />
-      Architect & Blockchain Developer
+      System Architect & Blockchain Developer
     </td>
     <td align="center" width="300px">
       <a href="https://github.com/gitadak">
@@ -306,7 +306,7 @@ flowchart TD
         <b>Soumyadeep Adak</b>
       </a>
       <br />
-      Cybersecurity Specialist 
+      Backend developer and Cybersecurity Specialist 
     </td>
     <td align="center" width="300px">
       <a href="https://github.com/Piyush-Sarkar">
