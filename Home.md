@@ -30,7 +30,6 @@
 ## 🏗️ System Architecture
 
 <img width="2752" height="600" alt="end-to-end_architecture" src="https://github.com/user-attachments/assets/e8366486-685c-4eed-96f5-f6c91cfce662" />
-<div align="center">
 
 ### How It Works
 
@@ -97,7 +96,7 @@ The RLE (Real-time Log Engine) detects the following attack types from raw HTTP 
 ## 📂 Project Structure
 
 ```
-CyberDefenseX_Ultra/
+CyberDefenseX/
 │
 ├── .github/
 │   └── workflows/
