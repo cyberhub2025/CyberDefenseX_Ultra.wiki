@@ -4,7 +4,7 @@
 
 > A fully autonomous Cyber Defense System combining **real-time AI threat detection**, **blockchain-backed tamper-proof audit logs**, and **self-healing infrastructure** — delivering analyst-grade explainability and automated incident response.
 
-![Social Media (4)](https://github.com/user-attachments/assets/315a9f53-83f1-4a97-9c62-73e65308c705)
+![Social Media (4)](https://github.com/user-attachments/assets/f4aa8d63-168d-4ebd-88cc-98abfe25d8c8)
 
 [![Live Demo](https://img.shields.io/badge/🌐_Live_Demo-GitHub_Pages-blue?style=for-the-badge)](https://cyberhub2025.github.io/CyberDefenseX_Ultra/)
 [![Docs](https://deepwiki.com/badge.svg)](https://deepwiki.com/cyberhub2025/CyberDefenseX_Ultra)
@@ -29,7 +29,8 @@
 
 ## 🏗️ System Architecture
 
-<img width="1747" height="930" alt="System Architecture" src="https://github.com/user-attachments/assets/d3b6d64d-88e1-4839-a6f1-c4153e23ff13" />
+<img width="2752" height="600" alt="end-to-end_architecture" src="https://github.com/user-attachments/assets/e8366486-685c-4eed-96f5-f6c91cfce662" />
+<div align="center">
 
 ### How It Works
 
